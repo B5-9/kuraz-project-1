@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  background: #fff;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
